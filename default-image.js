@@ -1,0 +1,2 @@
+// Neutral color sample generated locally; no external artwork.
+(()=>{const c=document.createElement('canvas');c.width=c.height=32;const ctx=c.getContext('2d');const colors=['#293444','#303b4b','#394253','#df6554','#e76b59','#f27761','#458cb0','#5099bb','#60a5c4','#d0ad69','#dfbc75','#e9ca89'];for(let y=0;y<4;y++)for(let x=0;x<3;x++){ctx.fillStyle=colors[y*3+x];ctx.fillRect(3+x*9,3+y*7,8,6)}window.DEFAULT_IMAGE=c.toDataURL()})();

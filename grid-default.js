@@ -1,0 +1,1 @@
+(()=>{const c=document.createElement('canvas');c.width=c.height=512;const ctx=c.getContext('2d');ctx.fillStyle='#293444';ctx.fillRect(96,96,320,320);ctx.fillStyle='#e76b59';ctx.fillRect(128,128,128,128);ctx.fillStyle='#5099bb';ctx.fillRect(256,128,128,128);ctx.fillStyle='#dfbc75';ctx.fillRect(128,256,256,128);window.GRID_DEFAULT=c.toDataURL()})();
